@@ -4,7 +4,7 @@ Plateforme web pour la gestion LMNP (loueur en meublé non professionnel) : su
 
 **Statut :** production  
 **Rôle :** Tech lead & développeur full‑stack  
-**Public cible :** utilisateurs LMNP (non communiqué plus précisément)  
+**Public cible :** utilisateurs LMNP  
 **Accès production :** `https://app.my-lmnp.fr`
 **Site vitrine :** `https://my-lmnp.fr`
 
@@ -67,20 +67,20 @@ Plateforme web pour la gestion LMNP (loueur en meublé non professionnel) : su
 ## Structure des dossiers
 ```
 .
-├── inelys-lmnp-back/
+├── api/
 │   ├── src/
 │   │   ├── modules/          # Modules métier (auth, biens, recettes, amortissements, etc.)
 │   │   ├── shared/           # Utilitaires partagés
 │   │   └── database/         # Migrations et configuration DB
 │   ├── docs/                 # Documentation technique
 │   └── test/                 # Tests e2e
-├── inelys-lmnp-front/
+├── app/
 │   ├── app/                  # Routes App Router
 │   ├── features/             # Features (feature-based)
 │   ├── components/           # UI partagés
 │   ├── lib/                  # Utilitaires
 │   └── cypress/              # Tests E2E
-└── inelys-lmnp-monitoring/
+└── monitoring/
     └── docker-compose.dev.yml
 ```
 
