@@ -6,7 +6,6 @@ Plateforme web pour la gestion LMNP (loueur en meublé non professionnel) : su
 **Rôle :** Tech lead & développeur full‑stack  
 **Public cible :** utilisateurs LMNP  
 **Accès production :** `https://app.my-lmnp.fr`
-**Site vitrine :** `https://my-lmnp.fr`
 
 ## Résumé
 **Problème résolu :** gestion des déclarations LMNP et des données associées dans un outil unique.  
