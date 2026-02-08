@@ -1,4 +1,4 @@
-# Inelys LMNP
+# My LMNP
 
 Plateforme web pour la gestion LMNP (loueur en meublé non professionnel) : suivi des biens, recettes/charges, amortissements et clôture fiscale.
 
